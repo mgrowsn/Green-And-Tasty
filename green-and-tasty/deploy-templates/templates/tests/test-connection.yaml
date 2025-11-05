@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: "{{ include "green-and-tasty.fullname" . }}-test-connection"
+  labels:
+    {{- include "green-and-tasty.labels" . | nindent 4 }}
+  annotations:
+    "helm.sh/hook": test-success
+spec:
+  containers:
+    - name: wget
+      image: busybox
+      command: ['wget']
+      args: ['{{ include "green-and-tasty.fullname" . }}:{{ .Values.service.port }}']
+  restartPolicy: Never

@@ -1,0 +1,47 @@
+[33m2679034[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mdevelop-backend[m[33m, [m[1;31morigin/develop-backend[m[33m)[m Nandini's Final Code Merged. For User Story 6
+[33m9f3e2cb[m[33m ([m[1;31morigin/feature/EPMEDAI-20915[m[33m)[m fixed changes in get all reservations and delete reservations
+[33m7c95016[m fixed changes in get all reservations and delete reservations
+[33m5cc321f[m Fix the changes done in get all reservations and deletion of a reservation
+[33m3b90690[m Autowired Removed
+[33m44d0046[m User Story 10 Successfully integrated and tested
+[33md0c1237[m Merge branch 'feature/EPMEDAI-20913' into 'develop-backend'
+[33mee7c4a8[m[33m ([m[1;31morigin/feature/EPMEDAI-20913[m[33m)[m Merge Conflicts Resolved for Us5, Us10
+[33m8e889c7[m Dishes Model changed according to Report generation
+[33md88c01f[m Dishes Model changed according to Report generation
+[33m1d175b3[m final fix
+[33m4940638[m Sonar test done till dto
+[33m3abb8d2[m Sonar test done till dto
+[33m323038a[m merged develo backend into feature
+[33m44d158f[m wrong spelling
+[33m0258581[m pre order final
+[33m533e429[m pre order
+[33m2194eaf[m Developer Nandini Changes pushed to develop-backend for User Story 6 { Getting All reservations and Delete Reservations by ID }
+[33ma78d25c[m Merge remote-tracking branch 'origin/feature/EPMEDAI-20915' into develop-backend
+[33m840bcb1[m Reservation deletion and get all reservations is done
+[33m5bd5de7[m[33m ([m[1;31morigin/feature/EPMEDAI-20922[m[33m)[m Creation Updation and Get all Feedbacks iS done
+[33m78befbb[m[33m ([m[1;31morigin/feature/EPMEDAI-20917[m[33m)[m Booking By Client and Updating the Booking
+[33mde2ad0f[m Booking New Reservations Worked
+[33m8fc0828[m added locations/select-options
+[33mde270e0[m TimeSlots added as a DTO
+[33m08eeff0[m USER STORY 1,2,3 DONE
+[33m57b8004[m Project Structure Configured
+[33m27d4271[m Project Structure Configured
+[33m17db531[m DynamoDB, Models, ExceptionHandlers all Configured in code
+[33m640ee59[m[33m ([m[1;33mtag: [m[1;33mbuild/0.1.0-SNAPSHOT.1[m[33m)[m Project Structure Created and Ingress Updated
+[33mb689fa5[m Add deployment templates for green-and-tasty
+[33mb26e659[m[33m ([m[1;31morigin/master[m[33m)[m Create .gitattributes
+[33m7ddb321[m Merge pull request #1 from alezander86/master
+[33md971c2d[m [EPMDEDP-12699]: chore: Update Dockerfile image version
+[33md80bc8e[m[33m ([m[1;33mtag: [m[1;33m0.1.0[m[33m)[m Update Dockerfile
+[33m9903312[m Update Dockerfile
+[33m28e3e80[m Replace tabs with spaces
+[33med03466[m Modify gitignore file
+[33m264a6b3[m Replace tabs with spaces in pom.xml
+[33m479e238[m Update JUnit4 version
+[33m42fedee[m Add JUnit
+[33m988f657[m Change to Java17
+[33mb564c0c[m Update Dockerfile
+[33mc9c71c9[m Update Dockerfile
+[33ma037cfb[m Update Dockerfile
+[33m8daf3b1[m add dockerfile
+[33m722f78b[m init project
